@@ -2,7 +2,7 @@
 <script type="module">
 import {init,THREE,cl} from './lib.js';
 const q=new URLSearchParams(location.search);const W=+q.get('w')||720,H=W*16/9;
-const K=init(W,H);K.EU=await(await fetch('./eu.json')).json();const mod=await import('./'+q.get('m')+'.js');const T=JSON.parse(q.get('T'));const draw=mod.build(K);
+const K=init(W,H);K.EU=await(await fetch('./eu.json')).json();K.WO=await(await fetch('./mondo.json')).json();const mod=await import('./'+q.get('m')+'.js');const T=JSON.parse(q.get('T'));const draw=mod.build(K);
 const V=new THREE.Vector3();
 window.frame=(t,ql=.93)=>{let i=0;T.T.forEach((a,k)=>{if(a[0]-.05<=t)i=k});const b=i+1<T.T.length?T.T[i+1][0]:T.D,e=t-T.T[i][0],u=cl(e/(b-T.T[i][0]));
  let o,mz=1,yw=0,pt=0,dx=0,dy=0;
