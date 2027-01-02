@@ -1,0 +1,1 @@
+cd /home/claude/v3d; bash spedisci4.sh "$@"; i=""; k=0; for n in "$@"; do ffmpeg -v error -y -i v29/3d-$n.mp4 -vf "fps=1/4,scale=200:-1,tile=10x1" -frames:v 1 /tmp/s-$n.png; i="$i -i /tmp/s-$n.png"; k=$((k+1)); done; ffmpeg -v error -y $i -filter_complex vstack=$k /tmp/s3.png

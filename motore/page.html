@@ -13,6 +13,7 @@ window.frame=(t,ql=.93)=>{let i=0;T.T.forEach((a,k)=>{if(a[0]-.05<=t)i=k});const
   const ts=ww*ls;mz*=1+.22*Math.exp(-ts*13);
   if(i===0){const q=Math.exp(-t*5);dx=.02*q*Math.sin(t*70);dy=.02*q*Math.sin(t*83)}
  }else o=draw(i,u,Math.max(0,e),t);
+ if(o.fermo){mz=1;yw=pt=dx=dy=0}
  const l=o.look,z=(o.z||1.4)*mz;const r0=o.pos.map((v,n)=>(v-l[n])*z);const R=Math.hypot(...r0);
  const cy=Math.cos(yw),sy=Math.sin(yw);const r1=[r0[0]*cy+r0[2]*sy,r0[1]+R*pt,r0[2]*cy-r0[0]*sy];const p=r1.map((v,n)=>l[n]+v+(n===0?dx*R:n===1?dy*R:0));
  K.C.position.set(...p);K.C.up.set(0,1,0);K.C.lookAt(...l);K.C.fov=o.fov||34;K.C.updateProjectionMatrix();K.C.updateMatrixWorld();

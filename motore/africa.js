@@ -1,0 +1,13 @@
+import {THREE,CIa,CIg,L,L3,PIA,W3,acqua,add,albero,arrow,auto,back,barra,bas,botto,box,cam,capra,casa,cielo,circP,cl,cuore,cyl,dentro,eiffel,elefante,europa,ext,festa,film,fondo,freccia,globo,grp,italia,lathe,lerp,letto,liquid,luna,man,mat,metro,moai,monte,mulo,neve,nuovo,nuvola,occhio,palma,pianeta,pino,piramide,pizza,pop,rnd,saluta,sole,spaccato,spazio,sph,spring,squalo,ss,stanza,std,stelle,strato,studio,targa,tela,terra,terraTex,testo,tor,tube,vetro,via} from './kit.js';
+import {AF,GR} from './africadati.js';
+const me=la=>Math.log(Math.tan(Math.PI/4+la*Math.PI/360))*57.3;
+const sh=(g,r,P,c,d=.16)=>add(g,new THREE.ExtrudeGeometry(new THREE.Shape(r.map(([lo,la])=>new THREE.Vector2(...P(la,lo)))),{depth:d,bevelEnabled:false}),std(c,{roughness:.8}),0,0,0);
+const GC=(la,lo)=>[(lo+41)*Math.cos(la*Math.PI/180),la-72];
+export const build=K=>film(K,[(g,K)=>{const k=.0235,P=(la,lo)=>[(lo+12)*k*1.0,(me(Math.max(-80,la))-42)*k];tela(g,K,P,12,14,{se:r=>Math.max(...r.map(p=>p[1]))>-60});const M=grp(g,0,0,-.68);const a=sh(M,AF,P,'#ff8a1f',.1),b=sh(M,GR,P,'#f4f9fc',.1);return{a,b,P}},
+(g,K)=>{box(g,80,80,.2,std('#2b86ad',{roughness:.9}),0,0,-1,0);const s=.056;const a=grp(g,0,0,0);sh(a,AF,(la,lo)=>[(lo-17.5)*s*.98,(la-2)*s],'#ff8a1f',.25).position.z=-.8;const G=[...Array(14)].map((_,k)=>{const q=grp(g);const z=[-9,-9,-2,-2,-2,-2,0][k%7];sh(q,GR,(la,lo)=>{const[x,y]=GC(la,lo);return[x*s,y*s]},k%2?'#f4f9fc':'#cfe6f2',.12);return q});const R=[[-.95,1.1],[-.2,1.35],[.5,1.25],[1.1,1.0],[-1.25,.45],[-.5,.5],[.2,.45],[.95,.3],[1.5,.25],[.1,-.35],[.75,-.55],[.25,-1.2],[.8,-1.35],[.45,-1.95]];return{a,G,R}},
+(g,K)=>{spazio(K,0,200);const G=globo(g,K,1.9,0,.6,0);G.notte(0);G.children[G.children.length-1].visible=false;G.rotation.y=G.giro(5);return{G}}],
+[[0,[[.2,-.4,12.5],[0,-.2,11.5],[0,0,-.6]],(h,u,t)=>{const q=1+.04*Math.sin(t*8);h.a.position.z=h.b.position.z=.12+.1*Math.sin(t*6)},[['GROENLANDIA',h=>{const p=h.P(72,-40);return[h.x+p[0],p[1],-.3]},-20,-120,.03],['AFRICA',h=>{const p=h.P(5,18);return[h.x+p[0],p[1],-.3]},60,210,.2]]],
+[0,[[0,0,10],[0,-.1,11.5],[0,0,-.6]],(h,u,t)=>{h.b.position.z=.15;h.a.position.z=.15+.1*Math.sin(t*6)},[['FALSO',[-.4,.6,0],-60,-120,.2]]],
+[1,[[.2,-.4,11.5],[0,-.1,10.5],[0,0,0]],(h,u,t)=>{h.G.forEach((q,k)=>{const f=ss(k*.05,k*.05+.22,u);q.position.set(lerp(k%2?4:-4,h.R[k][0]*.9,f),lerp(3,h.R[k][1]*.9,f),lerp(3,-.5,f));q.scale.setScalar(.98)})},[['14 VOLTE',[.3,-1.9,0],190,60,.7]]],
+[2,[[.2,.8,12],[0,.8,10.5],[0,.7,0]],(h,u,t)=>{h.G.rotation.x=lerp(.1,.95,ss(.1,.8,u))},[['QUI È GIUSTA',[.1,.6,1.9],0,260,.05],['QUI SI GONFIA',[-.2,2.1,1.2],0,-140,.45]]],
+[2,[[-.2,.8,10.5],[0,.8,11.5],[0,.7,0]],(h,u,t)=>{h.G.rotation.x=.25;h.G.rotation.y=h.G.giro(5)+t*.5}]]);

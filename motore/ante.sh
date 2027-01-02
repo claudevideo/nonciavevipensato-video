@@ -1,0 +1,1 @@
+cd /home/claude/v3d; for n in "$@"; do [ -f /home/claude/v/st-$n/t.json ] || python3 st2.py $n voice 2>&1 | grep -E "durata|Error|Trace"; RIS=450 python3 st2.py $n s ${FR:-.2,.8} 2>&1 | grep -vi warn | tail -4; done

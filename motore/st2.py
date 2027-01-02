@@ -16,6 +16,7 @@ def par(r):
         else: P.append(h+q)
     return re.sub(r'\s+',' ',sp).strip(),'|'.join(P)
 class V5(V3):
+    def ctat(s): return s.T[4][0]+.1 if s.short=='cieco' else super().ctat()
     def voice(s):
         import soundfile as sf; from voce import say; from mix import load,SR
         t=.0;T=[]
@@ -57,7 +58,7 @@ class V5(V3):
     def lab(s,c,tx,x,y,dx,dy,k):
         k=cl(k); t=s.now
         if k<=0 or t<.4: return
-        X,Y=x+dx+6*math.sin(t*2.3+len(tx)),y+dy+6*math.sin(t*2.9+x*.01); z=42; w=s.mw(c,tx,z)+60; X=max(w/2+40,min(W-w/2-40,X)); Y=max(560,min(1500,Y))
+        X,Y=x+dx+6*math.sin(t*2.3+len(tx)),y+dy+6*math.sin(t*2.9+x*.01); z=42; w=s.mw(c,tx,z)+60; X=max(w/2+40,min(W-w/2-40,X)); Y=max(690 if t<s.hk() else 560,min(1500,Y))
         c.set_source_rgba(1,1,1,.95*k); c.set_line_width(4); c.new_path(); c.move_to(x,y); c.line_to(lerp(x,X,k),lerp(y,Y,k)); c.stroke(); circ(c,x,y,10*back(k),ARA,1,(1,1,1),4)
         c.save(); c.translate(X,Y); q=max(.02,back(k)); c.scale(q,q); s.rr(c,-w/2,-38,w,76,38); c.set_source_rgba(.07,.10,.17,.92); c.fill(); txt2(c,tx,-w/2+30,15,z,(1,1,1),1,'Montserrat ExtraBold',0); c.restore()
     def tit(s,c,t):

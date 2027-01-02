@@ -315,3 +315,190 @@ V('salto','salto','E SE…',"Se saltiamo|tutti insieme?",[
 ([(3,0,1)],"Però il botto|*lo sentono tutti."),
 ([(4,0,1)],"Tu salti|*o resti fermo?")],
 [(0,.35,'boom'),(2,.55,'ding'),(3,.4,'boom'),(4,.5,'ding')])
+# settimana 4-10 gennaio
+def C(n,tag,tit,righe,fx): V(n,n,tag,tit,[([(k,0,1)],r) for k,r in enumerate(righe)],fx)
+B_=[(0,.3,'boom'),(1,.35,'boom'),(2,.45,'ding'),(3,.4,'boom'),(4,.4,'ding')]
+C('perielio','PROPRIO ORA',"Il Sole è vicinissimo.|E tu hai freddo?",[
+"In questi giorni il Sole è nel punto più vicino dell'anno.|*E tu geli.",
+"Cinque milioni di chilometri|*più vicino che a luglio.",
+"Ma la Terra è storta.|*I raggi arrivano di striscio.",
+"In Australia invece|*sono in spiaggia.",
+"Tu dove vorresti stare?|*Neve o mare?"],B_)
+C('miliardo','PROVA TU',"Hai già vissuto|un miliardo?",[
+"Un milione di secondi|*sono undici giorni e mezzo.",
+"Un miliardo di secondi?|*Prova a indovinare.",
+"Trentuno anni|*e otto mesi.",
+"È un compleanno|*che nessuno festeggia.",
+"Tu l'hai già passato?|*Sì o no?"],B_)
+C('spazio','LO SAPEVI?',"Milano:|mare o spazio?",[
+"Da Milano lo spazio|*è più vicino del mare.",
+"Il mare sta|*a [centoventi~120] chilometri.",
+"Lo spazio|*comincia a cento.",
+"Se la macchina andasse in su,|*in un'ora ci arrivi.",
+"Mare o spazio:|*dove vai?"],B_)
+C('cieco','PROVA TU',"Hai un buco|nell'occhio",[
+"Hai un buco nell'occhio.|*Te lo faccio vedere.",
+"Chiudi l'occhio sinistro.|*Fissa la croce.",
+"Avvicina piano il telefono.|*Non guardare la palla.",
+"A un certo punto|*la palla sparisce.",
+"Lì il tuo occhio|*non vede niente.",
+"È sparita?|*Sì o no?"],[(0,.3,'boom'),(1,.5,'ding'),(3,.6,'boom'),(4,.3,'boom'),(5,.4,'ding')])
+C('pizza','PROVA TU',"Due pizze medie|o una grande?",[
+"Due pizze da trenta|*o una da [quarantacinque~45]?",
+"Sembra meglio due.|*E invece no.",
+"Quella grande ha più pizza|*di tutte e due insieme.",
+"Il bordo cresce un po'.|*La pizza cresce tantissimo.",
+"Tu quale prendi?|*Due o una?"],B_)
+C('everest','E SE…',"E se l'Everest|finisse in mare?",[
+"Prendi l'Everest|*e buttalo in mare.",
+"Nel punto più profondo|*sparisce tutto.",
+"Sopra la cima restano|*due chilometri d'acqua.",
+"Laggiù è buio pesto.|*Eppure qualcuno ci vive.",
+"Tu scenderesti?|*Sì o no?"],B_)
+C('vicino','LO SAPEVI?',"Torino: Londra|o Reggio Calabria?",[
+"Torino è più vicina a Londra|*che a Reggio Calabria.",
+"Misura in linea d'aria.|*Quasi cento chilometri in meno.",
+"Da Palermo|*Tunisi è più vicina di Roma.",
+"Da Lecce|*Atene è più vicina di Milano.",
+"L'Italia è lunghissima.|*Più di mille chilometri.",
+"Tu da dove parti?|*Scrivi la città."],[(0,.35,'boom'),(1,.5,'boom'),(2,.4,'ding'),(3,.4,'ding'),(4,.4,'boom'),(5,.4,'ding')])
+C('africa','LO SAPEVI?',"La mappa di scuola|ti ha mentito",[
+"Sulla mappa la Groenlandia|*sembra grande come l'Africa.",
+"È una bugia.|*Enorme.",
+"L'Africa è grande|*[quattordici~14] volte tanto.",
+"Più vai verso il Polo,|*più la mappa gonfia.",
+"Tu lo sapevi?|*Sì o no?"],B_)
+C('senzaluna','E SE…',"E se sparisse|la Luna?",[
+"La Luna sparisce stanotte.|*E se ne accorge anche il mare.",
+"Le maree|*calano di due terzi.",
+"Le notti|*diventano nere come la pece.",
+"E in milioni di anni|*la Terra inizia a barcollare.",
+"Ti mancherebbe?|*Sì o no?"],B_)
+C('naso','PROVA TU',"Stai vedendo|il tuo naso",[
+"Il tuo naso|*è sempre davanti ai tuoi occhi.",
+"Chiudi un occhio.|*Eccolo.",
+"Il cervello lo cancella.|*Tutto il giorno.",
+"Perché vederlo|*non gli serve a niente.",
+"Adesso lo vedi.|*Ti dà fastidio?"],B_)
+C('scava','E SE…',"Scava sotto|casa tua",[
+"Scava sotto casa tua,|*dritto fino dall'altra parte.",
+"Non esci|*in Cina.",
+"Esci in mezzo al Pacifico.|*In acqua.",
+"La terra più vicina|*è la Nuova Zelanda.",
+"Più di mille chilometri.|*A nuoto.",
+"Cosa ti porti?|*Pinne o barca?"],[(0,.3,'boom'),(1,.4,'ding'),(2,.45,'boom'),(3,.4,'ding'),(4,.4,'boom'),(5,.4,'ding')])
+C('alto','PROVA TU',"Stamattina|eri più alto",[
+"Stamattina eri più alto|*di adesso.",
+"Di notte la schiena|*si riempie d'acqua.",
+"Di giorno il tuo peso|*la schiaccia.",
+"E la sera hai perso|*più di un centimetro.",
+"Nello spazio, invece,|*cresci fino a cinque.",
+"Misurati stasera e domattina.|*Quanto cambia?"],[(0,.4,'boom'),(1,.4,'ding'),(2,.25,'boom'),(3,.5,'boom'),(4,.5,'ding'),(5,.5,'ding')])
+C('pianeti','LO SAPEVI?',"Cosa ci sta tra|noi e la Luna?",[
+"Tra noi e la Luna|*c'è un vuoto enorme.",
+"Metti Giove.|*Ci sta.",
+"Metti Saturno, senza anelli.|*Ci sta.",
+"Metti tutti gli altri.|*Ci stanno ancora.",
+"E tu pensavi|*che fosse vicina.",
+"Il tuo pianeta preferito?|*Scrivilo."],[(0,.5,'boom'),(1,.3,'boom'),(2,.3,'boom'),(3,.3,'boom'),(4,.5,'ding'),(5,.4,'ding')])
+C('nuvola','LO SAPEVI?',"Quanto pesa|una nuvola?",[
+"Quella nuvola pesa|*come cento elefanti.",
+"Cinquecento tonnellate.|*Sopra la tua testa.",
+"E allora perché|*non cade?",
+"Sono gocce minuscole.|*L'aria le tiene su.",
+"Ci passeresti sotto?|*Sì o no?"],B_)
+C('carte','PROVA TU',"Nessuno al mondo|l'ha mai visto",[
+"Mescola un mazzo di carte.|*Bene così.",
+"Quell'ordine, quasi di sicuro,|*non è mai esistito prima.",
+"I modi possibili sono un otto|*con [sessantasette~67] zeri.",
+"Più degli atomi|*di tutta la Terra.",
+"Hai appena fatto|*una cosa unica al mondo.",
+"Tu a cosa giochi?|*Scopa o briscola?"],[(0,.3,'ding'),(1,.5,'boom'),(2,.5,'boom'),(3,.3,'boom'),(4,.4,'ding'),(5,.4,'ding')])
+C('gemello','PROVA TU',"C'è il tuo gemello|nei commenti",[
+"Qualcuno qui sotto|*è nato il tuo stesso giorno.",
+"Bastano [ventitré~23] persone|*in una stanza.",
+"E una volta su due|*due fanno gli anni insieme.",
+"Con settanta|*è quasi certo.",
+"Scrivi giorno e mese.|*Troviamo il tuo gemello."],B_)
+F6=[(0,.35,'boom'),(1,.4,'boom'),(2,.45,'ding'),(3,.4,'boom'),(4,.4,'ding'),(5,.4,'ding')]
+C('moai','DA NON CREDERE',"Non sono|solo teste",[
+"Tu di loro|*conosci solo la testa.",
+"Scava.|*C'è tutto il corpo.",
+"Schiena, braccia, mani.|*Tutto sotto terra.",
+"Nessuno le ha sepolte.|*È stata la terra, in secoli.",
+"Sono quasi mille,|*su un'isola minuscola.",
+"Le tiri fuori|*o le lasci lì?"],F6)
+C('marsili','LO SAPEVI?',"Cosa c'è sotto|il Tirreno?",[
+"Tra Napoli e Palermo|*c'è un gigante sott'acqua.",
+"È un vulcano.|*Alto tremila metri.",
+"Lungo [settanta~70] chilometri.|*Il più grande d'Europa.",
+"La cima si ferma|*a cinquecento metri dalla superficie.",
+"Niente paura.|*Gli scienziati lo studiano.",
+"Lo conoscevi?|*Sì o no?"],F6)
+C('gibilterra','E SE…',"E se chiudessimo|il Mediterraneo?",[
+"Chiudi questo buco|*e il Mediterraneo sparisce.",
+"È largo|*solo [quattordici~14] chilometri.",
+"Senza l'oceano il mare evapora.|*In un migliaio d'anni.",
+"E in Sardegna|*ci vai a piedi.",
+"È già successo.|*Quasi sei milioni di anni fa.",
+"Mare o deserto:|*tu cosa scegli?"],F6)
+C('lunaita','E SE…',"E se l'Italia|fosse sulla Luna?",[
+"Metti l'Italia|*sulla Luna.",
+"È lunga un terzo|*di tutta la Luna.",
+"La Luna sembra enorme.|*È più stretta dell'Australia.",
+"E da lassù la Terra intera|*la copri col pollice.",
+"Tu ci andresti?|*Sì o no?"],B_)
+C('squali','DA NON CREDERE',"Più vecchi|degli alberi?",[
+"Gli squali sono più vecchi|*degli alberi.",
+"Quando sono arrivati loro,|*a terra c'era solo muschio.",
+"Poi gli alberi.|*Sessanta milioni di anni dopo.",
+"I dinosauri? Arrivati e spariti.|*Gli squali sono ancora qui.",
+"Squalo o dinosauro:|*chi vince?"],B_)
+C('cleopatra','DA NON CREDERE',"Cleopatra e|lo smartphone",[
+"Cleopatra è più vicina al tuo telefono|*che alle piramidi.",
+"La Grande Piramide|*era già lì da [duemilacinquecento~2500] anni.",
+"Da lei a noi|*ne sono passati duemila.",
+"Per Cleopatra le piramidi|*erano già roba antica.",
+"Viaggio nel tempo:|*passato o futuro?"],B_)
+C('cavi','DA NON CREDERE',"Internet non sta|nel cielo",[
+"Internet non sta nel cielo.|*Sta in fondo al mare.",
+"Tra un continente e l'altro|*passa tutto dai cavi.",
+"Grossi|*come il tubo del giardino.",
+"Dentro, fili di vetro|*sottili come capelli.",
+"Ogni tanto un'ancora ne rompe uno.|*E parte una nave.",
+"Un giorno senza internet:|*ce la fai?"],F6)
+C('palpebre','PROVA TU',"Non sbattere|le palpebre",[
+"Non sbattere le palpebre|*fino alla fine.",
+"Lo fai quindici volte al minuto.|*E non te ne accorgi.",
+"Ogni volta|*il mondo si spegne.",
+"Mettile in fila.|*Quasi mezz'ora di buio al giorno.",
+"E il cervello|*non ti dice niente.",
+"Ce l'hai fatta?|*Sì o no?"],F6)
+C('porte','PROVA TU',"Tre porte.|Tu quale apri?",[
+"Dietro una porta c'è una macchina.|*Dietro le altre, una capra.",
+"Scegli la prima.|*Ferma lì.",
+"Io so dov'è la macchina.|*Apro la terza: capra.",
+"Adesso puoi cambiare.|*Lo fai?",
+"Chi cambia|*vince due volte su tre.",
+"Chi resta,|*solo una.",
+"Non ci credi?|*Resti o cambi?"],[(0,.4,'boom'),(1,.4,'ding'),(2,.55,'boom'),(3,.5,'ding'),(4,.3,'boom'),(5,.4,'boom'),(6,.4,'ding')])
+C('pasta','E SE…',"La pasta|sull'Everest?",[
+"In cima all'Everest|*la pasta non viene.",
+"Lassù l'acqua bolle|*a [settanta~70] gradi.",
+"Bolle forte.|*Ma scalda poco.",
+"Al dente|*te la sogni.",
+"Già in montagna|*devi cuocerla di più.",
+"Tu come la mangi?|*Al dente o scotta?"],F6)
+C('buconero','E SE…',"La Terra dentro|una ciliegia",[
+"Schiaccia la Terra|*finché diventa una ciliegia.",
+"Montagne, mari, città.|*Tutto lì dentro.",
+"Adesso è|*un buco nero.",
+"Nemmeno la luce|*riesce a uscire.",
+"E la Luna?|*Gira come se niente fosse.",
+"La toccheresti?|*Sì o no?"],F6)
+C('befana','STANOTTE',"Quanto corre|la Befana?",[
+"Stanotte la Befana|*ha quattro milioni di calze.",
+"E ha solo|*dieci ore.",
+"Fanno più di cento calze|*al secondo.",
+"Un battito di ciglia|*e ne ha già fatte dieci.",
+"Tu cosa ci trovi?|*Dolci o carbone?"],B_)
