@@ -254,3 +254,49 @@ V('stelle','stelle','STANOTTE',"Cosa cade|dal cielo stanotte?",[
 ([(8,0,1)],"La Luna stavolta|*è sottile,|e non dà fastidio."),
 ([(9,0,1)],"Mandalo a chi|stanotte|*resta sveglio con te.")],
 [(0,.4,'boom'),(1,.4,'ding'),(2,.4,'boom'),(3,.5,'boom'),(4,.5,'ding'),(5,.6,'ding'),(6,.45,'boom'),(7,.6,'ding'),(9,.6,'ding')])
+V('ferma','ferma','E SE…',"E se la Terra|si fermasse?",[
+([(0,0,1)],"La Terra si ferma.|*Tu no."),
+([(1,0,1)],"Parti verso est|*a più di mille all'ora."),
+([(2,0,1)],"A Palermo voli|*più veloce che a Milano."),
+([(3,0,1)],"E il mare|*ti corre dietro."),
+([(4,0,1)],"L'unico posto fermo|*è il Polo."),
+([(5,0,1)],"Di che città sei?|*Ti dico a quanto voli.")],
+[(0,.32,'boom'),(1,.3,'boom'),(2,.45,'ding'),(3,.3,'boom'),(5,.5,'ding')])
+V('mare','mare','E SE…',"La tua città|finisce sott'acqua?",[
+([(0,0,1)],"Se si scioglie tutto il ghiaccio,|*il mare sale di [settanta~70] metri."),
+([(1,0,1)],"Venezia? Sparita.|*Anche Pisa."),
+([(2,0,1)],"Il Colosseo|*finisce quasi tutto sotto."),
+([(3,0,1)],"La Pianura Padana|*diventa un golfo."),
+([(4,0,1)],"Milano e Torino|*restano all'asciutto."),
+([(5,0,1)],"Scrivi la tua città.|*Sopra o sotto?")],
+[(0,.5,'boom'),(1,.3,'boom'),(2,.55,'boom'),(4,.35,'ding'),(5,.5,'ding')])
+V('uguale','uguale','LO SAPEVI?',"Napoli è più a nord|di New York?",[
+([(0,0,1)],"Napoli|*è più a nord|di New York."),
+([(1,0,1)],"Non ci credi?|*Segui la linea."),
+([(2,0,1)],"Roma|*è alta come Chicago."),
+([(3,0,1)],"Milano|*come Montréal."),
+([(4,0,1)],"Dove a gennaio|*fa meno dieci."),
+([(5,0,1)],"Scrivi la tua città.|*Ti dico la gemella.")],
+[(0,.25,'boom'),(1,.65,'ding'),(2,.65,'ding'),(3,.65,'ding'),(4,.3,'boom'),(5,.5,'ding')])
+V('sole','sole','E SE…',"E se il Sole|si spegnesse ora?",[
+([(0,0,1)],"Il Sole si è appena spento.|*E tu non lo sai."),
+([(1,0,1)],"Per otto minuti|*lo vedi ancora."),
+([(2,0,1)],"Poi buio.|*Di colpo."),
+([(3,0,1)],"Sparisce|*anche la Luna."),
+([(4,0,1)],"In una settimana|*il mondo è sotto zero."),
+([(5,0,1)],"Hai otto minuti.|*Chi chiami?")],
+[(0,.14,'boom'),(1,.3,'ding'),(2,.28,'boom'),(3,.4,'boom'),(5,.5,'ding')])
+V('valle','valle','LO SAPEVI?',"Ci stiamo tutti|in Valle d'Aosta?",[
+([(0,0,1)],"Tutta la gente del mondo|*ci sta|in Valle d'Aosta."),
+([(1,0,1)],"Otto miliardi di persone.|*In piedi."),
+([(2,0,1)],"Due o tre|*per ogni metro quadro."),
+([(3,0,1)],"E tutto il resto del pianeta?|*Vuoto."),
+([(4,0,1)],"Tu vicino a chi|*ti metti?")],
+[(0,.6,'boom'),(1,.35,'boom'),(2,.4,'ding'),(3,.6,'boom'),(4,.5,'ding')])
+V('stelleb','stelle','STANOTTE',"Guarda il cielo|stanotte",[
+([(0,0,1)],"Stanotte|*piove polvere|dallo spazio."),
+([(2,0,1)],"Arriva a [quarantuno~41] chilometri|*al secondo."),
+([(3,0,1)],"L'aria davanti si accende.|*Ed è una stella cadente."),
+([(7,0,1)],"Guarda tra le tre e le sei.|*Lontano dai lampioni."),
+([(9,0,1)],"Tu resti sveglio|*o dormi?")],
+[(0,.4,'boom'),(1,.4,'boom'),(2,.45,'boom'),(3,.6,'ding'),(4,.5,'ding')])
