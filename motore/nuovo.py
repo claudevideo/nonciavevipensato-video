@@ -300,3 +300,18 @@ V('stelleb','stelle','STANOTTE',"Guarda il cielo|stanotte",[
 ([(7,0,1)],"Guarda tra le tre e le sei.|*Lontano dai lampioni."),
 ([(9,0,1)],"Tu resti sveglio|*o dormi?")],
 [(0,.4,'boom'),(1,.4,'boom'),(2,.45,'boom'),(3,.6,'ding'),(4,.5,'ding')])
+V('ovest','ovest','LO SAPEVI?',"Trieste è più a ovest|di Napoli?",[
+([(0,0,1)],"Trieste|*è più a ovest|di Napoli."),
+([(1,0,1)],"Guarda la linea.|*Non mente."),
+([(2,0,1)],"Venezia|*è più a ovest|di Roma."),
+([(3,0,1)],"E sotto Milano|*c'è la Sardegna."),
+([(4,0,1)],"L'Italia è storta.|*Molto più di quanto pensi."),
+([(5,0,1)],"Tu di dove sei?|*Est o ovest?")],
+[(0,.3,'boom'),(1,.4,'ding'),(2,.5,'boom'),(3,.45,'ding'),(5,.5,'ding')])
+V('salto','salto','E SE…',"Se saltiamo|tutti insieme?",[
+([(0,0,1)],"Tutti gli italiani|*saltano insieme."),
+([(1,0,1)],"Quasi sessanta milioni.|*Nello stesso istante."),
+([(2,0,1)],"La Terra si sposta|*meno di un atomo."),
+([(3,0,1)],"Però il botto|*lo sentono tutti."),
+([(4,0,1)],"Tu salti|*o resti fermo?")],
+[(0,.35,'boom'),(2,.55,'ding'),(3,.4,'boom'),(4,.5,'ding')])
