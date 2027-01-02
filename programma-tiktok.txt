@@ -17,10 +17,10 @@
 2027-01-01 20:00 | 3d/3d-manica.mp4 | C'è una talpa d'acciaio sepolta sotto il mare 🌊 Tu passeresti in quel tunnel? 👇
 2027-01-01 21:00 | 3d/3d-panama.mp4 | Come fa una nave a salire una collina? 🚢 Lo sapevi? 👇
 2027-01-02 14:00 | 3d/3d-ferma.mp4 | La Terra si ferma. Tu no 🌍 Di che città sei? Ti dico a quanto voli 👇
-2027-01-02 16:00 | 3d/3d-mare.mp4 | La tua città finisce sott'acqua? 🌊 Scrivila: sopra o sotto? 👇
+2027-01-02 18:00 | 3d/3d-mare.mp4 | La tua città finisce sott'acqua? 🌊 Scrivila: sopra o sotto? 👇
 2027-01-02 20:00 | 3d/3d-uguale.mp4 | Napoli è più a nord di New York 🤯 Scrivi la tua città, ti dico la gemella 👇
-2027-01-02 21:00 | 3d/3d-ovest.mp4 | Trieste è più a ovest di Napoli 🧭 Tu di dove sei: est o ovest? 👇
-2027-01-03 14:00 | 3d/3d-sole.mp4 | Il Sole si è spento e tu non lo sai ☀️ Hai otto minuti: chi chiami? 👇
-2027-01-03 16:00 | 3d/3d-valle.mp4 | Tutta la gente del mondo ci sta in Valle d'Aosta 🏔️ Tu vicino a chi ti metti? 👇
-2027-01-03 20:00 | 3d/3d-stelleb.mp4 | Stanotte guarda il cielo 🌠 Tu resti sveglio o dormi? 👇
-2027-01-03 21:00 | 3d/3d-salto.mp4 | Tutti gli italiani saltano insieme 💥 Tu salti o resti fermo? 👇
+2027-01-02 22:00 | 3d/3d-ovest.mp4 | Trieste è più a ovest di Napoli 🧭 Tu di dove sei: est o ovest? 👇
+2027-01-03 13:00 | 3d/3d-sole.mp4 | Il Sole si è spento e tu non lo sai ☀️ Hai otto minuti: chi chiami? 👇
+2027-01-03 18:00 | 3d/3d-stelleb.mp4 | Stanotte guarda il cielo 🌠 Tu resti sveglio o dormi? 👇
+2027-01-03 20:00 | 3d/3d-valle.mp4 | Tutta la gente del mondo ci sta in Valle d'Aosta 🏔️ Tu vicino a chi ti metti? 👇
+2027-01-03 22:00 | 3d/3d-salto.mp4 | Tutti gli italiani saltano insieme 💥 Tu salti o resti fermo? 👇
