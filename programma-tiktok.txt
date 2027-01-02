@@ -24,3 +24,31 @@
 2027-01-03 18:00 | 3d/3d-stelleb.mp4 | Stanotte guarda il cielo 🌠 Tu resti sveglio o dormi? 👇
 2027-01-03 20:00 | 3d/3d-valle.mp4 | Tutta la gente del mondo ci sta in Valle d'Aosta 🏔️ Tu vicino a chi ti metti? 👇
 2027-01-03 22:00 | 3d/3d-salto.mp4 | Tutti gli italiani saltano insieme 💥 Tu salti o resti fermo? 👇
+2027-01-04 13:00 | 3d/3d-perielio.mp4 | Il Sole non è mai così vicino. E tu geli 🥶 Neve o mare? 👇
+2027-01-04 18:00 | 3d/3d-miliardo.mp4 | Hai già vissuto un miliardo di secondi? ⏱️ Sì o no? 👇
+2027-01-04 20:00 | 3d/3d-spazio.mp4 | Da Milano lo spazio è più vicino del mare 🚀 Tu dove vai? 👇
+2027-01-04 22:00 | 3d/3d-cieco.mp4 | Hai un buco nell'occhio. Fai la prova 👁️ La palla è sparita? 👇
+2027-01-05 13:00 | 3d/3d-pizza.mp4 | Due pizze da 30 o una da 45? 🍕 Tu quale prendi? 👇
+2027-01-05 18:00 | 3d/3d-africa.mp4 | La mappa di scuola ti ha mentito 🌍 Lo sapevi? 👇
+2027-01-05 20:00 | 3d/3d-porte.mp4 | Tre porte, una macchina, due capre 🐐 Resti o cambi? 👇
+2027-01-05 22:00 | 3d/3d-befana.mp4 | Stanotte la Befana corre più di tutti 🧹 Dolci o carbone? 👇
+2027-01-06 13:00 | 3d/3d-everest.mp4 | E se l'Everest finisse in fondo al mare? 🏔️ Tu scenderesti? 👇
+2027-01-06 18:00 | 3d/3d-gemello.mp4 | Qualcuno qui sotto è nato il tuo stesso giorno 🎂 Scrivi giorno e mese 👇
+2027-01-06 20:00 | 3d/3d-moai.mp4 | Non sono solo teste. Scava 🗿 Le tiri fuori o le lasci lì? 👇
+2027-01-06 22:00 | 3d/3d-naso.mp4 | Stai vedendo il tuo naso. Adesso 👃 Ti dà fastidio? 👇
+2027-01-07 13:00 | 3d/3d-vicino.mp4 | Torino è più vicina a Londra che a Reggio Calabria 🗺️ Tu da dove parti? 👇
+2027-01-07 18:00 | 3d/3d-nuvola.mp4 | Quella nuvola pesa come cento elefanti 🐘 Ci passeresti sotto? 👇
+2027-01-07 20:00 | 3d/3d-buconero.mp4 | Tutta la Terra dentro una ciliegia 🍒 La toccheresti? 👇
+2027-01-07 22:00 | 3d/3d-palpebre.mp4 | Non sbattere le palpebre fino alla fine 👀 Ce l'hai fatta? 👇
+2027-01-08 13:00 | 3d/3d-alto.mp4 | Stamattina eri più alto di adesso 📏 Misurati: quanto cambia? 👇
+2027-01-08 18:00 | 3d/3d-lunaita.mp4 | E se l'Italia fosse sulla Luna? 🌕 Tu ci andresti? 👇
+2027-01-08 20:00 | 3d/3d-squali.mp4 | Gli squali sono più vecchi degli alberi 🦈 Squalo o dinosauro? 👇
+2027-01-08 22:00 | 3d/3d-carte.mp4 | Mescola un mazzo: nessuno ha mai visto quell'ordine 🃏 Scopa o briscola? 👇
+2027-01-09 13:00 | 3d/3d-gibilterra.mp4 | E se chiudessimo il Mediterraneo? 🏜️ Mare o deserto? 👇
+2027-01-09 18:00 | 3d/3d-cavi.mp4 | Internet non sta nel cielo. Sta in fondo al mare 🌊 Un giorno senza: ce la fai? 👇
+2027-01-09 20:00 | 3d/3d-pianeti.mp4 | Tutti i pianeti ci stanno tra noi e la Luna 🪐 Il tuo preferito? 👇
+2027-01-09 22:00 | 3d/3d-cleopatra.mp4 | Cleopatra è più vicina al tuo telefono che alle piramidi 📱 Passato o futuro? 👇
+2027-01-10 13:00 | 3d/3d-scava.mp4 | Scava sotto casa tua: ecco dove esci 🕳️ Pinne o barca? 👇
+2027-01-10 18:00 | 3d/3d-senzaluna.mp4 | E se la Luna sparisse stanotte? 🌑 Ti mancherebbe? 👇
+2027-01-10 20:00 | 3d/3d-marsili.mp4 | C'è un gigante sotto il Tirreno 🌋 Lo conoscevi? 👇
+2027-01-10 22:00 | 3d/3d-pasta.mp4 | In cima all'Everest la pasta non viene 🍝 Al dente o scotta? 👇
